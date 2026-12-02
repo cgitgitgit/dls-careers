@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>We Are Hiring | Driveline Studios</title>
+<meta name="description" content="Driveline Studios is hiring an Account Manager and a Studio Photographer / In-House Content Creator. Full time, Metro-Detroit.">
+<meta property="og:title" content="We Are Hiring | Driveline Studios">
+<meta property="og:description" content="Two full time spots open in Metro-Detroit: Account Manager and Studio Photographer / In-House Content Creator.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+<style>
+  :root { --accent: #FDB515; --line: #222222; --muted: #A0A0A0; }
+  *, *::before, *::after { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: #000;
+    color: #fff;
+    font-family: 'Kanit', sans-serif;
+    font-weight: 300;
+    font-size: 17px;
+    line-height: 1.55;
+  }
+  main { max-width: 680px; margin: 0 auto; padding: 60px 24px 80px; }
+
+  .brand { margin: 0 0 56px; font-size: 14px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; }
+  .brand a { color: #fff; text-decoration: none; }
+
+  h1 {
+    margin: 0 0 20px;
+    font-size: clamp(44px, 11vw, 84px);
+    font-weight: 800;
+    line-height: 0.95;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+  }
+  h1 span { display: block; font-weight: 300; font-size: 0.5em; text-transform: none; letter-spacing: 0; margin-bottom: 6px; }
+  .intro { margin: 0 0 36px; color: var(--muted); max-width: 52ch; }
+
+  .roles { list-style: none; margin: 0 0 48px; padding: 0; border-top: 1px solid var(--line); }
+  .roles li { padding: 20px 0; border-bottom: 1px solid var(--line); }
+  .roles strong {
+    display: block;
+    font-size: clamp(20px, 4.6vw, 28px);
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+  .roles small { font-size: 13px; font-weight: 400; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+
+  h2 { margin: 0 0 24px; font-size: 26px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; }
+
+  .field { margin: 0 0 22px; padding: 0; border: 0; min-width: 0; }
+  label, legend {
+    display: block;
+    padding: 0;
+    margin: 0 0 8px;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+  .opt { color: var(--muted); font-weight: 300; text-transform: none; letter-spacing: 0; }
+  input[type="text"], input[type="email"], input[type="tel"], input[type="url"], textarea {
+    display: block;
+    width: 100%;
+    padding: 14px 16px;
+    background: #111;
+    border: 1px solid var(--line);
+    border-radius: 0;
+    color: #fff;
+    font: inherit;
+    font-weight: 400;
+  }
+  textarea { min-height: 140px; resize: vertical; }
+  input:focus, textarea:focus { outline: 2px solid #fff; outline-offset: 0; border-color: #fff; }
+
+  .choice {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 0 0 10px;
+    padding: 14px 16px;
+    background: #111;
+    border: 1px solid var(--line);
+    font-size: 16px;
+    font-weight: 400;
+    letter-spacing: 0;
+    text-transform: none;
+    cursor: pointer;
+  }
+  .choice input { accent-color: var(--accent); width: 18px; height: 18px; margin: 0; flex: none; }
+  .choice:has(input:checked) { border-color: #fff; }
+  .choice:has(input:focus-visible) { outline: 2px solid #fff; }
+
+  .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+
+  button {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 16px 32px;
+    background: transparent;
+    border: 1px solid #fff;
+    border-radius: 0;
+    color: #fff;
+    font: inherit;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    cursor: pointer;
+  }
+  button:hover, button:focus-visible { background: #fff; color: #000; outline: none; }
+  button[disabled] { opacity: 0.5; cursor: default; }
+
+  .status { margin: 20px 0 0; min-height: 1.5em; font-weight: 400; }
+  .status.is-error { color: #ff7a6b; }
+  .done { padding: 32px 0; border-top: 1px solid var(--line); }
+  .done p { margin: 0; color: var(--muted); }
+  .tag { margin: 56px 0 0; font-size: 13px; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; color: #555; }
+</style>
+</head>
+<body>
+<main>
+
+  <p class="brand"><a href="https://drivelinestudios.com">Driveline Studios</a></p>
+
+  <h1><span>We Are</span>Hiring</h1>
+  <p class="intro">The Driveline Studios team is growing. We have two full time spots open in Metro-Detroit. Tell us who you are and show us your work.</p>
+
+  <ul class="roles">
+    <li><strong>Account Manager</strong><small>Metro-Detroit &middot; Full Time</small></li>
+    <li><strong>Studio Photographer / In-House Content Creator</strong><small>Metro-Detroit &middot; Full Time</small></li>
+  </ul>
+
+  <form id="apply-form" novalidate>
+    <h2>Apply</h2>
+
+    <fieldset class="field">
+      <legend>Position</legend>
+      <label class="choice"><input type="radio" name="position" value="Account Manager" required> Account Manager</label>
+      <label class="choice"><input type="radio" name="position" value="Studio Photographer / In-House Content Creator"> Studio Photographer / In-House Content Creator</label>
+    </fieldset>
+
+    <div class="field">
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" autocomplete="name" maxlength="120" required>
+    </div>
+
+    <div class="field">
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" autocomplete="email" maxlength="200" required>
+    </div>
+
+    <div class="field">
+      <label for="phone">Phone <span class="opt">(optional)</span></label>
+      <input type="tel" id="phone" name="phone" autocomplete="tel" maxlength="40">
+    </div>
+
+    <div class="field">
+      <label for="link">Portfolio, resume, or LinkedIn link</label>
+      <input type="url" id="link" name="link" placeholder="https://" maxlength="500" required>
+    </div>
+
+    <div class="field">
+      <label for="about">Why you, why Driveline?</label>
+      <textarea id="about" name="about" maxlength="4000" required></textarea>
+    </div>
+
+    <!-- Spam trap: hidden from people, bots fill it in -->
+    <div class="hp" aria-hidden="true">
+      <label for="company">Company</label>
+      <input type="text" id="company" name="company" tabindex="-1" autocomplete="off">
+    </div>
+
+    <button type="submit">Send it &rarr;</button>
+    <p class="status" role="status" aria-live="polite"></p>
+  </form>
+
+  <p class="tag">Only the best.</p>
+</main>
+
+<script>
+(function () {
+  var form = document.getElementById("apply-form");
+  var status = form.querySelector(".status");
+  var button = form.querySelector("button");
+
+  function say(message, isError) {
+    status.textContent = message;
+    status.classList.toggle("is-error", !!isError);
+  }
+
+  form.addEventListener("submit", function (event) {
+    event.preventDefault();
+
+    if (!form.checkValidity()) {
+      say("Please pick a position and fill in every field (phone is optional).", true);
+      var firstBad = form.querySelector(":invalid:not(fieldset)");
+      if (firstBad) firstBad.focus();
+      return;
+    }
+
+    var data = Object.fromEntries(new FormData(form));
+    button.disabled = true;
+    say("Sending...");
+
+    fetch("/api/apply", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(data)
+    })
+      .then(function (response) {
+        return response.json().catch(function () { return {}; }).then(function (body) {
+          if (!response.ok) throw new Error(body.error || "");
+          finish();
+        });
+      })
+      .catch(function (error) {
+        button.disabled = false;
+        say(error.message || "Something went wrong and your application did not send. Please try again.", true);
+      });
+  });
+
+  function finish() {
+    var done = document.createElement("div");
+    done.className = "done";
+    done.innerHTML = "<h2>Got it.</h2><p>Thanks for applying. We read every one of these and will be in touch if it looks like a fit.</p>";
+    form.replaceWith(done);
+  }
+})();
+</script>
+</body>
+</html>
